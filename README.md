@@ -13,6 +13,13 @@ magnético mediante bobinas superconductoras de alta temperatura crítica (HTS).
 
 📄 **[Informe completo](./informe/informe-2026.pdf)** · 19 páginas
 
+🪧 **Presentado como póster** en el XXV Simposio Chileno de Física (SOCHIFI 2026), Santiago,
+23–26 de noviembre de 2026 · [ver póster y animación](./Poster)
+
+> **Nota:** el modelo siguió evolucionando después del informe 2026. Los resultados vigentes son
+> los del [póster](./Poster) (por ejemplo, 84 % de escape y 9.9 % de impactos en el barril del
+> cátodo en el caso base). Este README y el informe se actualizarán a esa versión.
+
 ---
 
 ## La cadena de modelos
