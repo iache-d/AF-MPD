@@ -1,10 +1,8 @@
-# Modelo actual (notebooks/modelo-actual.ipynb)
-numpy
+# notebooks/modelo-actual.ipynb
+numpy>=2.0
 scipy
 matplotlib
-tqdm
+joblib
+psutil
 ipython
 notebook
-
-# Solo para compilar la etapa preliminar en C++ (preliminar-cpp/)
-# pybind11

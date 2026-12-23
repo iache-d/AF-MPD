@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas este código o sus resultados, por favor cítalo así."
+type: software
+title: "AF-MPD: modelo cinético y cierre termoiónico para la erosión catódica en propulsores AF-MPD"
+authors:
+  - family-names: "Díaz"
+    given-names: "Ignacio"
+    affiliation: "Departamento de Física, Universidad Técnica Federico Santa María"
+repository-code: "https://github.com/iache-d/AF-MPD"
+url: "https://github.com/iache-d/AF-MPD"
+license: MIT
+date-released: "2026-12-23"
+keywords:
+  - AF-MPD
+  - cathode erosion
+  - electric propulsion
+  - test-particle
