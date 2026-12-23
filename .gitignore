@@ -1,5 +1,8 @@
-# Artefactos de compilacion del modulo C++ preliminar
-preliminar-cpp/build/
+# Corridas descomprimidas por el cuaderno (el repositorio guarda solo el .zip)
+notebooks/resultados_semillas/
+
+# Artefactos de compilación del módulo C++ preliminar
+archivo/preliminar-cpp/build/
 *.pyd
 *.so
 *.o
@@ -11,10 +14,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
-
-# Salidas que generan los cuadernos al ejecutarse
-*.csv
-*.pkl
 
 # Sistema operativo
 Thumbs.db
