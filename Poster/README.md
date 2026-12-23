@@ -8,6 +8,8 @@ Departamento de Física, Universidad Técnica Federico Santa María, Santiago, C
 
 Poster presented at the XXV Simposio Chileno de Física (SOCHIFI 2026), Santiago, Chile, 23–26 November 2026.
 
+**[Download the poster (PDF, A0)](poster_SOCHIFI2026.pdf)**
+
 ## Animation
 
 ![Argon ions moving through the thruster channel in the base case](ions_base_case.gif)
