@@ -38,20 +38,25 @@ Caso base: campo de 0,5 T y temperatura electrónica de 3 eV. Media ± desviaci�
 |---|---|---|---|---|
 | 84,1 ± 0,3 % | 9,9 ± 0,4 % | 0,0 % | 5,5 ± 0,3 % | 16,5 ± 0,1 eV |
 
-**1. La erosión mecánica que causan estos iones queda por debajo de la térmica.** La energía media de impacto es la mitad
-del umbral de *sputtering* de argón sobre tungsteno (34 eV). Con tungsteno puro el margen es amplio; con tungsteno toriado
-es menor, y depende de la temperatura iónica y del umbral adoptados.
+El 0,5 % restante sigue en vuelo: cada corrida termina cuando queda menos de esa fracción.
+
+**1. En el caso base, la erosión mecánica que causan estos iones queda por debajo de la térmica.** La energía media de impacto
+es la mitad del umbral de *sputtering* de argón sobre tungsteno (34 eV). Con tungsteno puro el margen es amplio en todos los
+casos evaluados. Con tungsteno toriado no siempre se mantiene: en el más desfavorable (temperatura electrónica de 5 eV, iónica
+de 3 eV y corrección de Schottky), el *sputtering* es entre 1,2 y 3,6 veces la evaporación del sustrato con la capa de torio
+completa. Aun así, equivale a menos del 2 % de la erosión medida en cátodos toriados por Auweter-Kurtz et al. (1993).
 
 **2. Un campo más intenso protege el barril, pero no enfría la punta.**
 
 | Configuración | Carga iónica sobre el cátodo, relativa al caso base |
 |---|---|
 | Tobera de 0,5 T (base) | 100 % (7,7 W) |
-| Tobera de 5 T | 23 ± 2 % |
+| Tobera de 5 T | 23 ± 3 % |
 | *Cusp* prescrito (0,5 + 1 T) | 124 ± 4 % |
 
-La carga iónica es decenas de veces menor que la potencia del arco, y el cierre termoiónico la compensa: la temperatura de la
-punta, que gobierna la evaporación, cambia menos de 2 K. En este modelo, el blindaje del barril no alarga por sí solo la
+La carga iónica es entre 44 y 94 veces menor que la potencia neta que el arco entrega al cátodo (362 W con tungsteno toriado y
+725 W con tungsteno puro, una parte menor de los 10 kW de la descarga), y el cierre termoiónico la compensa: la temperatura de
+la punta, que gobierna la evaporación, cambia menos de 2 K. En este modelo, el blindaje del barril no alarga por sí solo la
 vida por evaporación. Los 5 T superan lo ensayado hasta ahora en propulsores.
 
 **3. A igual sustrato, la función de trabajo pesa más que el punto de fusión.**
@@ -62,7 +67,10 @@ vida por evaporación. Los 5 T superan lo ensayado hasta ahora en propulsores.
 | Tungsteno toriado | 2,63 eV | 2705 K | 990 K | ~9 años (*) |
 
 (*) Es la evaporación del sustrato de tungsteno con la capa de torio completa. La vida real de ese cátodo la gobierna el
-agotamiento del torio, que el modelo no incluye. El modelo recupera así un criterio de selección ya establecido en la práctica.
+agotamiento del torio, que el modelo no incluye.
+
+El modelo recupera así un criterio de selección ya establecido en la práctica. Las temperaturas tienen una incertidumbre del
+orden de 100 K, comparable al margen del tungsteno puro ([detalle](#incertidumbre-de-la-temperatura)).
 
 ![Evaporación frente a la temperatura de la punta, con las mediciones de Auweter-Kurtz et al. (1993)](./notebooks/figuras/es/funcion_trabajo.png)
 
@@ -73,8 +81,20 @@ agotamiento del torio, que el modelo no incluye. El modelo recupera así un crit
 - El agotamiento del torio, la eyección de gotas fundidas, el ataque químico y el transitorio de encendido.
 - La variación radial de la temperatura dentro del cátodo: la conducción es unidimensional.
 
-La temperatura absoluta de la punta tiene una incertidumbre de decenas de kelvin, según la corrección de Schottky, la función
-de trabajo y el área emisora que se adopten. Las sensibilidades están en las secciones 21 y 25 del cuaderno.
+### Incertidumbre de la temperatura
+
+La temperatura absoluta de la punta depende de hipótesis que el modelo no resuelve. En el tungsteno puro, cuyo margen a la
+fusión es de 110 K:
+
+| Hipótesis | Cambio en la temperatura de la punta |
+|---|---|
+| Corrección de Schottky, con un campo de 10⁶ a 10⁷ V/m | −28 a −88 K |
+| Función de trabajo, ± 0,05 eV | ± 36 K |
+| Emisión desde la mitad de la cara de la punta | +79 K |
+| Emisión desde un tercio de la cara | +114 K, justo sobre la fusión |
+
+En el tungsteno toriado pesa más la capa de torio: si está incompleta, la punta puede subir varios cientos de kelvin. Todas
+las sensibilidades están en las secciones 21 y 25 del cuaderno.
 
 ## Cómo ejecutarlo
 
